@@ -90,7 +90,7 @@ test("миграция: старая таблица payment получает к�
 
 test("packCreditRub: пакет зачисляет номинал по поштучной цене", () => {
   const byId = Object.fromEntries(PACKS.map((pack) => [pack.id, packCreditRub(pack)]));
-  assert.deepEqual(byId, { start: 2500, studio: 6750 });
+  assert.deepEqual(byId, { mini: 1250, start: 2500, studio: 6750 });
 });
 
 test("пакет: платим цену пакета, на баланс зачисляется номинал", () => {

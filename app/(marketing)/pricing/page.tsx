@@ -16,7 +16,7 @@ export const dynamic = "force-dynamic";
 export const metadata = {
   title: "Цены — Раздеватор",
   description:
-    "Фото — 100 ₽, видео — 250 ₽ за генерацию. Пакеты за 2000 ₽ и 5000 ₽ со скидкой. Оплата с баланса, без подписки.",
+    "Фото — 100 ₽, видео — 250 ₽ за генерацию. Пакеты за 1000 ₽, 2000 ₽ и 5000 ₽ со скидкой. Оплата с баланса, без подписки.",
 };
 
 const PER_ITEM = [
@@ -133,7 +133,7 @@ export default function PricingPage() {
             Больше генераций за меньшую цену — когда фото и видео нужно много.
           </p>
 
-          <div className="mt-6 grid gap-5 md:grid-cols-2">
+          <div className="mt-6 grid gap-5 md:grid-cols-3">
             {PACKS.map((pack) => (
               <div
                 key={pack.id}
