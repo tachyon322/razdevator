@@ -175,7 +175,8 @@ function PackOptions({
               </span>
             </div>
             <p className="mt-1 text-xs text-faint">
-              {pack.images} фото · {pack.videos} видео · на баланс{" "}
+              {pack.images} фото ·{" "}
+              {pack.videos > 0 && <>{pack.videos} видео · </>}на баланс{" "}
               {formatPrice(packCreditRub(pack))}
             </p>
             <BuyPackButton
